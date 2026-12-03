@@ -1,0 +1,21 @@
+# ==============================================================================
+# VERCEL DEPLOYMENT IGNORE (.vercelignore)
+# ==============================================================================
+# File dan folder yang dicantumkan di sini tidak akan diunggah ke Vercel Cloud,
+# menghemat bandwidth dan mempercepat durasi build.
+# ==============================================================================
+
+# Arsip Proyek Lama (Sebelum Update - Refactor)
+(Sebelum Update - Refactor)/
+
+# Testing & Dev Tools
+tests/
+vitest.config.mjs
+
+# AI Agent Skills Cache
+.agents/
+skills-lock.json
+
+# Dokumentasi & Git
+.git/
+*.log
